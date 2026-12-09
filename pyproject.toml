@@ -69,7 +69,7 @@ dev = [
 [tool.pyright]
 include = ["src"]
 extraPaths = ["src"]
-pythonVersion = "3.13"
+pythonVersion = "3.12"
 typeCheckingMode = "standard"
 venvPath = "."
 venv = ".venv"

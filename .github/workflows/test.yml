@@ -27,7 +27,7 @@ jobs:
       contents: read # For repo checkout
     strategy:
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version: ["3.10", "3.11", "3.12.16"]
       fail-fast: false
     defaults:
       run:
